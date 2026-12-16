@@ -1,0 +1,38 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"dbclient/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 0,
+			"id" : "common::@bfc844598bd03e848b3c"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "dbclientlib_autogen_timestamp_deps::@ae0077a4058e324897a3",
+	"isGeneratorProvided" : true,
+	"name" : "dbclientlib_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "dbclient",
+		"source" : "dbclient"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

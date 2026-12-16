@@ -1,0 +1,38 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"dbclient/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 0,
+			"id" : "dbclientlib::@ae0077a4058e324897a3"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "MariaDbWebClient_autogen_timestamp_deps::@ae0077a4058e324897a3",
+	"isGeneratorProvided" : true,
+	"name" : "MariaDbWebClient_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "dbclient",
+		"source" : "dbclient"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

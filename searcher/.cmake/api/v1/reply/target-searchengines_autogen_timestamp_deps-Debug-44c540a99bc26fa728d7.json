@@ -1,0 +1,38 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"desktop/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 0,
+			"id" : "common::@bfc844598bd03e848b3c"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "searchengines_autogen_timestamp_deps::@def4530a579a80183f1e",
+	"isGeneratorProvided" : true,
+	"name" : "searchengines_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "desktop",
+		"source" : "desktop"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

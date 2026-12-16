@@ -1,0 +1,324 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "common",
+					"jsonFile" : "directory-common-Debug-df8a23303754f0cfc2e1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "common",
+					"targetIndexes" : 
+					[
+						12,
+						13,
+						14
+					]
+				},
+				{
+					"build" : "dbclient",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-dbclient-Debug-1cc234dada54f2b03f94.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "dbclient",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "desktop",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-desktop-Debug-cecd2ffecf8522784e96.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "desktop",
+					"targetIndexes" : 
+					[
+						9,
+						10,
+						11,
+						18,
+						19,
+						20
+					]
+				},
+				{
+					"build" : "server",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-server-Debug-63d197fe04fb97341fbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "server",
+					"targetIndexes" : 
+					[
+						6,
+						7,
+						8
+					]
+				},
+				{
+					"build" : "tests",
+					"jsonFile" : "directory-tests-Debug-70e4927a02b591d5c1f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"name" : "QtSearchSuite",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 5,
+					"id" : "EngineTests::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-EngineTests-Debug-89504c5a7ce02448724a.json",
+					"name" : "EngineTests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "EngineTests_autogen::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-EngineTests_autogen-Debug-428ca4ca001e53887292.json",
+					"name" : "EngineTests_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "EngineTests_autogen_timestamp_deps::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-EngineTests_autogen_timestamp_deps-Debug-a505e63ea72138ba2a68.json",
+					"name" : "EngineTests_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "MariaDbWebClient::@ae0077a4058e324897a3",
+					"jsonFile" : "target-MariaDbWebClient-Debug-ebef61c62bfd462e19d4.json",
+					"name" : "MariaDbWebClient",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "MariaDbWebClient_autogen::@ae0077a4058e324897a3",
+					"jsonFile" : "target-MariaDbWebClient_autogen-Debug-91b95f7ab1c8dcb9fbab.json",
+					"name" : "MariaDbWebClient_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "MariaDbWebClient_autogen_timestamp_deps::@ae0077a4058e324897a3",
+					"jsonFile" : "target-MariaDbWebClient_autogen_timestamp_deps-Debug-cb8b04b7fc4310f952e8.json",
+					"name" : "MariaDbWebClient_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "MariaDbWsServer::@d19778d2e34a1e3ddfc0",
+					"jsonFile" : "target-MariaDbWsServer-Debug-9dfc5d288ce3d8cccc93.json",
+					"name" : "MariaDbWsServer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "MariaDbWsServer_autogen::@d19778d2e34a1e3ddfc0",
+					"jsonFile" : "target-MariaDbWsServer_autogen-Debug-0be12554b1001de3652f.json",
+					"name" : "MariaDbWsServer_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "MariaDbWsServer_autogen_timestamp_deps::@d19778d2e34a1e3ddfc0",
+					"jsonFile" : "target-MariaDbWsServer_autogen_timestamp_deps-Debug-e1606da13d911257d657.json",
+					"name" : "MariaDbWsServer_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "QtSearchSuite::@def4530a579a80183f1e",
+					"jsonFile" : "target-QtSearchSuite-Debug-8da407daa4d2240376be.json",
+					"name" : "QtSearchSuite",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "QtSearchSuite_autogen::@def4530a579a80183f1e",
+					"jsonFile" : "target-QtSearchSuite_autogen-Debug-3b5338eb26333a8579f6.json",
+					"name" : "QtSearchSuite_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "QtSearchSuite_autogen_timestamp_deps::@def4530a579a80183f1e",
+					"jsonFile" : "target-QtSearchSuite_autogen_timestamp_deps-Debug-8409a1d951333950a4ef.json",
+					"name" : "QtSearchSuite_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "common::@bfc844598bd03e848b3c",
+					"jsonFile" : "target-common-Debug-a793cae30cfb115dcd49.json",
+					"name" : "common",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "common_autogen::@bfc844598bd03e848b3c",
+					"jsonFile" : "target-common_autogen-Debug-0512b0e53c898dc6dc8b.json",
+					"name" : "common_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "common_autogen_timestamp_deps::@bfc844598bd03e848b3c",
+					"jsonFile" : "target-common_autogen_timestamp_deps-Debug-289f0e48c7c41b4cee2a.json",
+					"name" : "common_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "dbclientlib::@ae0077a4058e324897a3",
+					"jsonFile" : "target-dbclientlib-Debug-8ced9bc730ae9a59f297.json",
+					"name" : "dbclientlib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "dbclientlib_autogen::@ae0077a4058e324897a3",
+					"jsonFile" : "target-dbclientlib_autogen-Debug-cd8f2800487e374bf41a.json",
+					"name" : "dbclientlib_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "dbclientlib_autogen_timestamp_deps::@ae0077a4058e324897a3",
+					"jsonFile" : "target-dbclientlib_autogen_timestamp_deps-Debug-4413eaa6dfa6864e84e5.json",
+					"name" : "dbclientlib_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "searchengines::@def4530a579a80183f1e",
+					"jsonFile" : "target-searchengines-Debug-8549903d74000f3c7b7b.json",
+					"name" : "searchengines",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "searchengines_autogen::@def4530a579a80183f1e",
+					"jsonFile" : "target-searchengines_autogen-Debug-09c50519897eec60d822.json",
+					"name" : "searchengines_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "searchengines_autogen_timestamp_deps::@def4530a579a80183f1e",
+					"jsonFile" : "target-searchengines_autogen_timestamp_deps-Debug-44c540a99bc26fa728d7.json",
+					"name" : "searchengines_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/_2026__/2900/QtSearchSuite05/build/Desktop_Qt_6_12_1_MinGW_64_bit-Debug",
+		"source" : "C:/_2026__/2900/QtSearchSuite05"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

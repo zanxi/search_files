@@ -1,0 +1,42 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"desktop/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 0,
+			"id" : "dbclientlib::@ae0077a4058e324897a3"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "searchengines::@def4530a579a80183f1e"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "QtSearchSuite_autogen_timestamp_deps::@def4530a579a80183f1e",
+	"isGeneratorProvided" : true,
+	"name" : "QtSearchSuite_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "desktop",
+		"source" : "desktop"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}
